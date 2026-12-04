@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — EMI Calculator</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #2563eb;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #0b1220;
+        --surface: #111c2e;
+        --text: #e5edf8;
+        --muted: #b7c4d8;
+        --primary: #8bb5ff;
+        --border: #334155;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 18px;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--surface);
+    }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin-top: 0; font-size: 1.7rem; }
+    h2 { margin-top: 1.6rem; font-size: 1.15rem; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    a { color: var(--primary); }
+    .updated { color: var(--muted); font-size: .9rem; }
+    @media (max-width: 480px) {
+      body { padding: 10px; }
+      main { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">EMI Calculator · Last updated December 3, 2026</p>
+
+  <p>This policy explains how EMI Calculator handles information when you use the app. The app provides loan calculations on your device and does not require an account.</p>
+
+  <h2>Information processed on your device</h2>
+  <p>To calculate and display results, the app processes loan amounts, annual interest rates, tenure, interest calculation method, prepayment inputs, loan comparison offers, and the resulting EMI and repayment figures.</p>
+  <p>If you save a successful EMI calculation to History, the app stores its loan inputs, selected interest method, calculated EMI and totals, a generated record identifier, and the calculation time. Your selected Light, Dark, or Follow System appearance preference is also stored locally.</p>
+  <p>Prepayment and loan comparison values are used to provide those features and are not added to EMI Calculation History or the JSON history backup.</p>
+
+  <h2>Collection and transmission</h2>
+  <p>The current app has no account service, advertising or analytics SDK, or developer-operated server connection. It does not automatically transmit your loan inputs, calculation history, or appearance preference to the developer. The app does not request standard permissions for contacts, location, camera, or microphone.</p>
+
+  <h2>Sharing, exports, and backups</h2>
+  <p>If you choose Share Calculation or Share Comparison, Android opens its share interface and sends the selected summary to the app you choose. PDF and Excel exports are temporarily created in the app's private cache and shared through Android's file-sharing mechanism.</p>
+  <p>If you export a JSON backup, it contains your saved calculation history and appearance preference. You choose the destination through Android's document picker. A destination may be local storage or a third-party provider, including a cloud provider. If you restore a backup, the selected file is read for that operation.</p>
+  <p>Information you send to another app, or save with a document provider, may be handled under that service's own privacy policy. The app does not control those services. You decide whether to share or export information.</p>
+
+  <h2>Storage, retention, and deletion</h2>
+  <p>Saved history and appearance preferences are kept in the app's private storage on your device. They remain until you delete individual history entries, clear History, or uninstall the app. The app's Android manifest disables standard automatic backup. You may still create a backup file yourself; deleting in-app history does not delete files you previously exported.</p>
+  <p>Shared PDF and Excel files are placed in the app cache before sharing. Android may clear cache files; you can also clear the app's cache in Android settings. Recipients or document providers may retain copies after you share or export them.</p>
+
+  <h2>Security</h2>
+  <p>Local history and preferences use Android's app-private storage. The app does not add a separate encryption layer to these records. Protect access to your device and take care when sharing or saving exported files.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>This policy may be updated if the app's behavior or applicable requirements change. The latest version will be available in the app's Settings and through the public policy page used for distribution.</p>
+
+  <h2>Contact</h2>
+  <p>For privacy questions, contact the developer using the contact email shown on the EMI Calculator Google Play listing.</p>
+</main>
+</body>
+</html>
