@@ -57,7 +57,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">EMI Calculator · Last updated December 3, 2026</p>
+  <p class="updated">EMI Calculator · Last updated December 6, 2026</p>
 
   <p>This policy explains how EMI Calculator handles information when you use the app. The app provides loan calculations on your device and does not require an account.</p>
 
@@ -66,8 +66,15 @@
   <p>If you save a successful EMI calculation to History, the app stores its loan inputs, selected interest method, calculated EMI and totals, a generated record identifier, and the calculation time. Your selected Light, Dark, or Follow System appearance preference is also stored locally.</p>
   <p>Prepayment and loan comparison values are used to provide those features and are not added to EMI Calculation History or the JSON history backup.</p>
 
-  <h2>Collection and transmission</h2>
-  <p>The current app has no account service, advertising or analytics SDK, or developer-operated server connection. It does not automatically transmit your loan inputs, calculation history, or appearance preference to the developer. The app does not request standard permissions for contacts, location, camera, or microphone.</p>
+  <h2>Advertising and consent</h2>
+  <p>The app displays one banner ad at the bottom of the main Calculator screen, provided by Google's Google Mobile Ads Next-Gen SDK. The Google User Messaging Platform (UMP) SDK contacts Google to refresh consent information and retrieve any privacy messages configured for the app. Depending on the user's region and the published message, UMP may present consent and privacy choices. The app requests an ad only when UMP reports that ads may be requested; if ads are not permitted, the app does not initialize the ads SDK or request or show a banner. When UMP reports that a privacy-options entry point is required, the user can open it from Settings and revisit available choices. The choices shown depend on applicable requirements and the messages configured in AdMob.</p>
+  <p>When Google Mobile Ads is active, it may automatically collect and send data to Google, including the device's IP address (which may be used to estimate general location); user product interactions such as app launches, taps, and video views; diagnostic and performance data such as crash logs, app launch time, and app hang information; and device or account identifiers such as the Android advertising ID, app set ID, and, where applicable, other identifiers associated with accounts signed in on the device. Google describes these data uses as advertising, analytics, and fraud prevention. Data sent by the SDK is encrypted in transit using TLS. The Android advertising ID can be reset or deleted through Android's advertising settings.</p>
+  <p>Google may share SDK-collected data with advertising partners and service providers involved in delivering, measuring, and protecting advertising, as described in Google's policies. Recipients and processing can depend on the ad request and Google's services. See <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">Google's SDK data disclosure</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> for details and current practices.</p>
+  <p>The app does not declare or request Android location permission. The SDK may still estimate general location from the IP address as described above. The app does not send your loan amount, interest rate, tenure, repayment schedule, history, or prepayment inputs to the advertising SDK.</p>
+  <p>The UMP SDK processes consent status and the user's privacy choices so they can be applied to ad requests. The app does not receive or store payment credentials or use loan calculation values to target advertisements.</p>
+
+  <h2>Other collection and transmission</h2>
+  <p>Apart from Google Mobile Ads and UMP described above, the app has no account service, separate analytics SDK, or developer-operated server connection. It does not automatically transmit your loan inputs, calculation history, or appearance preference to the developer. The app does not request permissions for contacts, location, camera, or microphone. Network access is used by Google Mobile Ads and UMP for advertising and consent services.</p>
 
   <h2>Sharing, exports, and backups</h2>
   <p>If you choose Share Calculation or Share Comparison, Android opens its share interface and sends the selected summary to the app you choose. PDF and Excel exports are temporarily created in the app's private cache and shared through Android's file-sharing mechanism.</p>
