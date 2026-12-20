@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Privacy Policy — EMI Calculator</title>
+  <title>Privacy Policy - EMI Calculator &amp; Loan Planner</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -13,7 +13,8 @@
       --text: #0f172a;
       --muted: #475569;
       --primary: #2563eb;
-      --border: #e2e8f0;
+      --border: #dbe3ef;
+      --note: #eff6ff;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -23,76 +24,87 @@
         --muted: #b7c4d8;
         --primary: #8bb5ff;
         --border: #334155;
+        --note: #172b49;
       }
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 18px;
+      padding: 20px;
       background: var(--background);
       color: var(--text);
-      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
     }
     main {
-      max-width: 760px;
+      max-width: 800px;
       margin: 0 auto;
-      padding: 24px;
+      padding: clamp(20px, 5vw, 42px);
       border: 1px solid var(--border);
       border-radius: 18px;
       background: var(--surface);
+      box-shadow: 0 16px 48px rgb(15 23 42 / 8%);
     }
     h1, h2 { line-height: 1.25; }
-    h1 { margin-top: 0; font-size: 1.7rem; }
-    h2 { margin-top: 1.6rem; font-size: 1.15rem; }
-    p, li { color: var(--muted); }
-    strong { color: var(--text); }
-    a { color: var(--primary); }
-    .updated { color: var(--muted); font-size: .9rem; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.75rem, 4vw, 2.2rem); }
+    h2 { margin: 2rem 0 .7rem; font-size: 1.2rem; }
+    p { margin: .75rem 0; color: var(--muted); }
+    .updated { margin: 0 0 1.5rem; font-size: .92rem; }
+    a { color: var(--primary); text-underline-offset: .16em; }
+    .scope { padding-bottom: 1rem; border-bottom: 1px solid var(--border); }
     @media (max-width: 480px) {
       body { padding: 10px; }
-      main { padding: 18px; }
+      main { border-radius: 12px; }
+    }
+    @media print {
+      :root { color-scheme: light; }
+      body { padding: 0; background: #fff; color: #111827; }
+      main { max-width: none; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+      a { color: #1d4ed8; }
     }
   </style>
 </head>
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">EMI Calculator · Last updated December 6, 2026</p>
+  <p class="updated">Effective date: December 21, 2026</p>
 
-  <p>This policy explains how EMI Calculator handles information when you use the app. The app provides loan calculations on your device and does not require an account.</p>
+  <p class="scope">This policy applies to <strong>EMI Calculator &amp; Loan Planner</strong>, shown inside the app as <strong>EMI Calculator</strong> (Android package <code>com.rajpatel.emicalculator</code>), published by RajNova Labs. The reviewed Android release is version 1.0 and uses Google Mobile Ads Next-Gen SDK 1.7.0 and Google User Messaging Platform (UMP) SDK 4.0.0. The app does not require or create an app account.</p>
 
   <h2>Information processed on your device</h2>
-  <p>To calculate and display results, the app processes loan amounts, annual interest rates, tenure, interest calculation method, prepayment inputs, loan comparison offers, and the resulting EMI and repayment figures.</p>
-  <p>If you save a successful EMI calculation to History, the app stores its loan inputs, selected interest method, calculated EMI and totals, a generated record identifier, and the calculation time. Your selected Light, Dark, or Follow System appearance preference is also stored locally.</p>
-  <p>Prepayment and loan comparison values are used to provide those features and are not added to EMI Calculation History or the JSON history backup.</p>
+  <p>To calculate results, the app processes loan amounts, annual interest rates, loan tenure, interest method, prepayment values, comparison offers, and resulting EMI and repayment figures on your device. If you save a calculation to History, the app stores its loan inputs, method, calculated results, a record identifier, and calculation time in private app storage. Your appearance preference is also stored locally.</p>
+  <p>Prepayment and comparison inputs are not added to EMI History or the JSON history backup. The app does not automatically send your loan inputs, repayment schedule, calculation history, comparison or prepayment values, or appearance preference to the developer or advertising SDKs. The app does not collect or store payment credentials and does not use loan calculation values to target advertisements. There is no app login, account database, or developer-operated analytics server.</p>
 
-  <h2>Advertising and consent</h2>
-  <p>The app displays one banner ad at the bottom of the main Calculator screen, provided by Google's Google Mobile Ads Next-Gen SDK. The Google User Messaging Platform (UMP) SDK contacts Google to refresh consent information and retrieve any privacy messages configured for the app. Depending on the user's region and the published message, UMP may present consent and privacy choices. The app requests an ad only when UMP reports that ads may be requested; if ads are not permitted, the app does not initialize the ads SDK or request or show a banner. When UMP reports that a privacy-options entry point is required, the user can open it from Settings and revisit available choices. The choices shown depend on applicable requirements and the messages configured in AdMob.</p>
-  <p>When Google Mobile Ads is active, it may automatically collect and send data to Google, including the device's IP address (which may be used to estimate general location); user product interactions such as app launches, taps, and video views; diagnostic and performance data such as crash logs, app launch time, and app hang information; and device or account identifiers such as the Android advertising ID, app set ID, and, where applicable, other identifiers associated with accounts signed in on the device. Google describes these data uses as advertising, analytics, and fraud prevention. Data sent by the SDK is encrypted in transit using TLS. The Android advertising ID can be reset or deleted through Android's advertising settings.</p>
-  <p>Google may share SDK-collected data with advertising partners and service providers involved in delivering, measuring, and protecting advertising, as described in Google's policies. Recipients and processing can depend on the ad request and Google's services. See <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">Google's SDK data disclosure</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> for details and current practices.</p>
-  <p>The app does not declare or request Android location permission. The SDK may still estimate general location from the IP address as described above. The app does not send your loan amount, interest rate, tenure, repayment schedule, history, or prepayment inputs to the advertising SDK.</p>
-  <p>The UMP SDK processes consent status and the user's privacy choices so they can be applied to ad requests. The app does not receive or store payment credentials or use loan calculation values to target advertisements.</p>
+  <h2>Google advertising and consent services</h2>
+  <p>The app uses Google Mobile Ads Next-Gen SDK 1.7.0 to request a banner ad and UMP SDK 4.0.0 to refresh consent information and display a privacy message when one is required. When the app process starts, it asks UMP to refresh consent information before it knows whether a form will appear. UMP may transmit information as part of that request before any form is displayed. A later choice to accept or decline does not undo information already sent by the request.</p>
+  <p>The app initializes Google Mobile Ads only after UMP reports that ads may be requested. That UMP status is one condition for an ad request, not a guarantee that a request will be sent. The app sends a banner request only after the ad SDK has initialized successfully, Android reports a validated internet connection, and an available banner view has a usable width. If these application-level conditions are not met, the app does not send a banner request. When UMP reports that a privacy-options entry point is required, an Ad Privacy Options control appears in Settings. Choices and messages depend on your region, applicable requirements, and the messages configured by the publisher. The data needed for UMP's initial consent-information request may be transmitted even when no form is shown.</p>
 
-  <h2>Other collection and transmission</h2>
-  <p>Apart from Google Mobile Ads and UMP described above, the app has no account service, separate analytics SDK, or developer-operated server connection. It does not automatically transmit your loan inputs, calculation history, or appearance preference to the developer. The app does not request permissions for contacts, location, camera, or microphone. Network access is used by Google Mobile Ads and UMP for advertising and consent services.</p>
+  <h2>Information Google Mobile Ads may receive</h2>
+  <p>When an ad request is made, Google Mobile Ads may automatically collect or receive your IP address, which Google may use to estimate approximate location or region; product interactions such as app launches, taps, and video views; crash and technical diagnostics; and identifiers such as the Android advertising ID (AAID) and App Set ID.</p>
+  <p>Google Support has also confirmed that GMA Next-Gen may conditionally obtain a short-lived, encrypted, non-reversible token associated with a Google Account signed in on the device. This can occur even though the app has no account and does not provide an account ID. Google says this token is available only when applicable consent and the merged Android AD_ID permission permit it, and is omitted when personalization consent restricts it or the permission is absent. The app does not read or provide your Google Account credentials.</p>
+  <p>The app does not request Android location permission and disables GMA coarse-location API collection. Google may still infer approximate location or region from an IP address. The app does not send loan values, calculation history, or repayment schedules in ad requests.</p>
 
-  <h2>Sharing, exports, and backups</h2>
-  <p>If you choose Share Calculation or Share Comparison, Android opens its share interface and sends the selected summary to the app you choose. PDF and Excel exports are temporarily created in the app's private cache and shared through Android's file-sharing mechanism.</p>
-  <p>If you export a JSON backup, it contains your saved calculation history and appearance preference. You choose the destination through Android's document picker. A destination may be local storage or a third-party provider, including a cloud provider. If you restore a backup, the selected file is read for that operation.</p>
-  <p>Information you send to another app, or save with a document provider, may be handled under that service's own privacy policy. The app does not control those services. You decide whether to share or export information.</p>
+  <h2>Information UMP may transmit</h2>
+  <p>UMP may transmit an IP address and region information, consent-form interactions and saved consent choices, app and device metadata, and UMP performance diagnostics. Google describes this metadata as including the AdMob App ID, app package and version, publisher display name, UMP version, Android API level and OS version, device model, and language. A publisher-side UMP message experiment identifier may also be included as diagnostic metadata if such an experiment is configured.</p>
+  <p>The app does not provide a user's age to UMP; its under-age setting remains at the SDK's default false value. UMP does not transmit a persistent user, installation, or device identifier by default. Consent syncing is not enabled in this app, and the app does not call <code>setConsentSyncId()</code>.</p>
 
-  <h2>Storage, retention, and deletion</h2>
-  <p>Saved history and appearance preferences are kept in the app's private storage on your device. They remain until you delete individual history entries, clear History, or uninstall the app. The app's Android manifest disables standard automatic backup. You may still create a backup file yourself; deleting in-app history does not delete files you previously exported.</p>
-  <p>Shared PDF and Excel files are placed in the app cache before sharing. Android may clear cache files; you can also clear the app's cache in Android settings. Recipients or document providers may retain copies after you share or export them.</p>
+  <h2>How Google uses and shares SDK information</h2>
+  <p>Google says GMA information is used for advertising or marketing, analytics, and fraud prevention, security, and compliance. UMP information is used to provide consent functionality and privacy messages. UMP performance diagnostics support analytics and operation and improvement of the UMP service.</p>
+  <p>Information from both SDKs is transmitted to Google. Google Support describes AdMob, except for designated processor features, and Funding Choices (the service behind Privacy &amp; messaging and UMP) as controller services. Google says UMP consent-flow data is not sent to third-party ad-tech vendors as part of that flow. GMA may share relevant information with advertising partners or other providers for ad delivery, measurement, and protection, as described in Google's service information and privacy notices. The exact contractual scope depends on the publisher's accepted account terms and enabled features. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, <a href="https://business.safety.google/adsservices/">Google Ads service information</a>, and the <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">GMA Next-Gen data disclosure</a>.</p>
 
-  <h2>Security</h2>
-  <p>Local history and preferences use Android's app-private storage. The app does not add a separate encryption layer to these records. Protect access to your device and take care when sharing or saving exported files.</p>
+  <h2>Encryption, retention, and controls</h2>
+  <p>Google Support confirms that off-device traffic from the reviewed GMA and UMP SDK versions is encrypted in transit using HTTPS/TLS. The app stores History and appearance preferences in Android app-private storage; it does not add a separate encryption layer to those local records.</p>
+  <p>Google states in its <a href="https://policies.google.com/technologies/retention">data retention policy</a> that advertising server logs have part of the IP address removed after 9 months and cookie information after 18 months. Google describes these as anonymization steps. Google Support described the 18-month period as applying to cookie or advertising identifiers. These statements apply to the specified data and are not a field-by-field retention schedule. Google has not provided a separate UMP retention period or a specific retention duration for the conditional account-linked token. Google Support says UMP request and performance telemetry is logged on Google's servers and is not ephemeral.</p>
+  <p>Android advertising settings may let you reset or delete AAID, but that does not stop every SDK request or erase historical server records. Signed-in Google Account users may manage or delete some advertising activity through Google Account controls; those controls do not cover every device-level record.</p>
+  <p>History stores up to 50 saved calculations. When a successful calculation is saved, the app keeps at most the 50 records with the newest recorded calculation times; records outside that limit are removed from stored History. A new calculation saved after History reaches its limit can therefore cause the oldest record to be removed. You can also delete an individual History record or clear History in the app. These actions delete only on-device History and are not a request to delete SDK-collected data.</p>
+  <p>Your appearance preference is stored locally under a separate setting. Clearing History does not delete or reset that preference. It remains until you change it, clear app storage, or uninstall the app. Clearing Android app storage or uninstalling removes local app data and local UMP consent records, but does not erase Google-held SDK server logs or copies you exported or shared. The developer has no tool to delete individual historical unauthenticated GMA or UMP server logs. The app does not provide a request process for deleting those Google-held logs.</p>
 
-  <h2>Changes to this policy</h2>
-  <p>This policy may be updated if the app's behavior or applicable requirements change. The latest version will be available in the app's Settings and through the public policy page used for distribution.</p>
+  <h2>Sharing, exports, and backups you choose</h2>
+  <p>If you share a calculation or comparison, Android opens its share interface and transfers the selected summary to the destination app you choose. PDF and Excel exports are created temporarily in app-private cache and shared through Android's file-sharing mechanism. A recipient may retain a copy.</p>
+  <p>A JSON backup contains saved History and your appearance preference. You choose its destination through Android's document picker, which may select local storage or a cloud or document provider. The destination service's privacy terms govern copies it keeps. Restoring a backup reads the file you select. Standard Android automatic backup is disabled for this app. Deleting in-app History does not delete files you previously exported or shared.</p>
 
-  <h2>Contact</h2>
-  <p>For privacy questions, contact the developer using the contact email shown on the EMI Calculator Google Play listing.</p>
+  <h2>Contact and policy changes</h2>
+  <p>For privacy questions, contact RajNova Labs at <a href="mailto:rajnovalabs.support@gmail.com">rajnovalabs.support@gmail.com</a>. This contact is for privacy questions; the app does not provide a process for deleting individual historical Google SDK server logs.</p>
+  <p>This policy is effective on the date shown above. We may update it if the app, SDK versions, configuration, or data practices change. The current version of this policy is available at the <a href="https://patel8979.github.io/emi-calculator-privacy-policy/privacy_policy.html">app privacy policy URL</a>.</p>
 </main>
 </body>
 </html>
